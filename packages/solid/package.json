@@ -1,0 +1,18 @@
+{
+  "name": "@lynx-js/solid",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {},
+  "dependencies": {
+    "solid-js": "^1.9.0"
+  },
+  "devDependencies": {
+    "@lynx-js/types": "^4.0.0"
+  },
+  "peerDependencies": {
+    "@lynx-js/types": "*"
+  }
+}
