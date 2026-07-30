@@ -1,4 +1,4 @@
-# lynx-solid-starter
+# lynx-solidjs-starter
 
 A Lynx + SolidJS starter template.
 
